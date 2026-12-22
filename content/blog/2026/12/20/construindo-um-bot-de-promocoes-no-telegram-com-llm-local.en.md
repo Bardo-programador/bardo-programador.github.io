@@ -206,3 +206,7 @@ The bot also includes a deal alert system:
 ![Telegram bot deal alert system screenshot](https://pub-9e61c7f76b8c4ef496ec79bc80204d16.r2.dev/screenshots/2026/12/2026-12-22-130238-screenshot_2026-12-22_13-01-21.png)
 *Screenshot of the bot's deal alert system in action.*
 
+# Appendix
+
+The full source code for the project is available on GitHub: [Bardo-programador/BotTelegram](https://github.com/Bardo-programador/BotTelegram).
+

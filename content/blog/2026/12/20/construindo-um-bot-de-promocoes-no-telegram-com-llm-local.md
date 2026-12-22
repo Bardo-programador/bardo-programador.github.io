@@ -185,3 +185,7 @@ uv run bot-telegram --replay-failed # Reprocessa e compacta falhas do eval_sampl
 
 O bot também conta com um sistema de alertas de promoções:
 ![screenshot_2026 12 22_13 01 21](https://pub-9e61c7f76b8c4ef496ec79bc80204d16.r2.dev/screenshots/2026/12/2026-12-22-130238-screenshot_2026-12-22_13-01-21.png)
+
+# Apêndice
+
+O código-fonte completo do projeto está disponível no GitHub: [Bardo-programador/BotTelegram](https://github.com/Bardo-programador/BotTelegram).
